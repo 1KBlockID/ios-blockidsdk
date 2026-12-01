@@ -30,15 +30,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		VjHSEwIEyc2WWHOdyIdYq3A+knA=
+		caTulx0ptsWxUUW5j8gA34/j9r0=
 		</data>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		JEd6i4DCtHp2RBYadgFHSIqWy8E=
+		rI0KztJ5Pel7kgWWU0tsC0MCThc=
 		</data>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		dT4KBAYkhFRc2KnXhUtrTTJ7h1g=
+		xvGq0PePsZP8EFjFAk8kSbpPWDE=
 		</data>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -46,11 +46,7 @@
 		</data>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		dT4KBAYkhFRc2KnXhUtrTTJ7h1g=
-		</data>
-		<key>Modules/BlockID.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<data>
-		GyYAvrntFP1KFb0qtJB7cUXL/FE=
+		xvGq0PePsZP8EFjFAk8kSbpPWDE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -145,14 +141,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PAZC9En2yT7sFkt5jxU/eGoWo1NSKBPdn/3bV9QzwSU=
+			InqVUuukg81i7Xr+OxBll4o+duzVli/rw1e7WeWqxe8=
 			</data>
 		</dict>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1sYH3/0E2OBxAa5Z2gagq6rc2E/F6Ah/AJ4+NsYDH/w=
+			QyOUgEGOwaF8OQrMzzPyvwHqnGJWBVxGUS8kk3pu7IU=
 			</data>
 		</dict>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -166,14 +162,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1sYH3/0E2OBxAa5Z2gagq6rc2E/F6Ah/AJ4+NsYDH/w=
-			</data>
-		</dict>
-		<key>Modules/BlockID.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			g95lFkDxNIqG/9mAFic50jXBu8en8GD5u/TceeNc/5A=
+			QyOUgEGOwaF8OQrMzzPyvwHqnGJWBVxGUS8kk3pu7IU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
