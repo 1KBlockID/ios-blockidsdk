@@ -10,7 +10,7 @@
 		</data>
 		<key>ios-arm64/BlockID.framework/BlockID</key>
 		<data>
-		p6/VT+rG+K1EhpRZKet3MYTaEUg=
+		gHY24ju7iUKLjUmVBZ8ovz0OEgM=
 		</data>
 		<key>ios-arm64/BlockID.framework/DocumentScannerViewController.nib</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>ios-arm64/BlockID.framework/Info.plist</key>
 		<data>
-		caTulx0ptsWxUUW5j8gA34/j9r0=
+		kXN8oYi21r7ma4sdxZok5wiHTl0=
 		</data>
 		<key>ios-arm64/BlockID.framework/Modules/BlockID.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>ios-arm64/BlockID.framework/_CodeSignature/CodeResources</key>
 		<data>
-		707OhTAv2RYiFe0O9j2jFaCwvH4=
+		+/17k0PUHjgQqwFajYkP4CLhznM=
 		</data>
 		<key>ios-arm64/BlockID.framework/default.metallib</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlockID.framework/BlockID</key>
 		<data>
-		1NIcC3zPOCUatq5tWkOwmKCj2uU=
+		AlaUJRuDT2zyHr9W2Dg9QueJTyo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlockID.framework/DocumentScannerViewController.nib</key>
 		<data>
@@ -130,7 +130,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlockID.framework/Info.plist</key>
 		<data>
-		nLhbG3M3B94AlPZU8hJIN4FrFk0=
+		n+icMdi+5ooarOh2O7uNinQnId8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlockID.framework/Modules/BlockID.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -178,7 +178,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlockID.framework/_CodeSignature/CodeResources</key>
 		<data>
-		EvuY+J2XERbEDNHdiMkL11D6+SA=
+		+g/+LKZGv4SXhXdo0s2ENtVAOeY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlockID.framework/default.metallib</key>
 		<data>
@@ -230,11 +230,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			p6/VT+rG+K1EhpRZKet3MYTaEUg=
+			gHY24ju7iUKLjUmVBZ8ovz0OEgM=
 			</data>
 			<key>hash2</key>
 			<data>
-			XbuP6wiXj+m/ekISs7RoEYk0C3V6DuKwj2WR4q43qz4=
+			T++8mRx9tTXeRBw+Pc70z/F2aMbNqjJOiNQwLRm8ps8=
 			</data>
 		</dict>
 		<key>ios-arm64/BlockID.framework/DocumentScannerViewController.nib</key>
@@ -296,11 +296,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			caTulx0ptsWxUUW5j8gA34/j9r0=
+			kXN8oYi21r7ma4sdxZok5wiHTl0=
 			</data>
 			<key>hash2</key>
 			<data>
-			mQvIFbLG4KWvVfdc+/cYtLVQyKuPML5YpD+mSJJoHVU=
+			2PmYBjiqthgLSNRoWfXpk8ItnHmGkpZ2MuXGs8ubcUY=
 			</data>
 		</dict>
 		<key>ios-arm64/BlockID.framework/Modules/BlockID.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -384,11 +384,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			707OhTAv2RYiFe0O9j2jFaCwvH4=
+			+/17k0PUHjgQqwFajYkP4CLhznM=
 			</data>
 			<key>hash2</key>
 			<data>
-			sJfAHHTTmi1ZyqgU9pp779FMU6wl/gcqZjH84vMVGn4=
+			rRwFYI2HhdioTdRtJ+4TBDnAJfDBjLCE6x/EJQNEbZE=
 			</data>
 		</dict>
 		<key>ios-arm64/BlockID.framework/default.metallib</key>
@@ -494,11 +494,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			1NIcC3zPOCUatq5tWkOwmKCj2uU=
+			AlaUJRuDT2zyHr9W2Dg9QueJTyo=
 			</data>
 			<key>hash2</key>
 			<data>
-			CSGRLwJdRt4o3bq7w4XH5LpYSh6IndWi/73SgZgkMJ8=
+			pT8X3eaW+w03M2TmcS0aiSTPhSKaGe791gn1b+JltNo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlockID.framework/DocumentScannerViewController.nib</key>
@@ -560,11 +560,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			nLhbG3M3B94AlPZU8hJIN4FrFk0=
+			n+icMdi+5ooarOh2O7uNinQnId8=
 			</data>
 			<key>hash2</key>
 			<data>
-			iBIoIgkcl96ZFvrIeNDLosl5x/x9iXaspWJi7KcZh88=
+			6HNVBP+cJNfLrkam7alwQJYlwxpLEwl9IjCSIt8F8OI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlockID.framework/Modules/BlockID.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -692,11 +692,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			EvuY+J2XERbEDNHdiMkL11D6+SA=
+			+g/+LKZGv4SXhXdo0s2ENtVAOeY=
 			</data>
 			<key>hash2</key>
 			<data>
-			+guVZSelNhlPznzij5gTlMDwz8veoDSgdo8ZbP86TrA=
+			9XPtktmjS76lkPe4dQ59ETwfWqw52ZjnqjHCF368ltU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlockID.framework/default.metallib</key>
