@@ -6,15 +6,15 @@
 	<dict>
 		<key>BIDScannerView.nib</key>
 		<data>
-		8mxYnsFTwtUkcB4hYkrraG+W9Ig=
+		1Wdb0lMIMmVFdvnK03qGuL8uP0E=
 		</data>
 		<key>DocumentScannerViewController.nib</key>
 		<data>
-		C6roHZYeJv4cOMMcqu03V+5H3u8=
+		Zpqsaf+1WgoEboUE3D5DenXfAYs=
 		</data>
 		<key>Headers/BlockID-Swift.h</key>
 		<data>
-		fXwPXukMi12r3zhxQNeuRvpTN3U=
+		ZZNSaP59VB2IQVUyaa3rdIyEUtc=
 		</data>
 		<key>Headers/BlockID.h</key>
 		<data>
@@ -30,43 +30,51 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		n+icMdi+5ooarOh2O7uNinQnId8=
+		D50G8h5KPSredCEMZ5XrqoOCGFY=
 		</data>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		rI0KztJ5Pel7kgWWU0tsC0MCThc=
+		zGGydrfOER2r7SRblPjvMeR9wwY=
 		</data>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		m5I0a8Ma2d7plK4IqFtWTQJ+0W8=
+		tzhaVEUpmRNn87nGQ6Bu3Wft4n0=
 		</data>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		WWZYpgr4TqWxTzOolx2TrFPyFz0=
+		pJIywInabF9GGRHJuemmtc1unqQ=
 		</data>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		m5I0a8Ma2d7plK4IqFtWTQJ+0W8=
+		tzhaVEUpmRNn87nGQ6Bu3Wft4n0=
+		</data>
+		<key>Modules/BlockID.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
+		<data>
+		OrLxHSSYMw3KWD7e+60UF+F4Vg0=
 		</data>
 		<key>Modules/BlockID.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		rI0KztJ5Pel7kgWWU0tsC0MCThc=
+		zGGydrfOER2r7SRblPjvMeR9wwY=
 		</data>
 		<key>Modules/BlockID.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		jLQhw1ciHJEE2OG8hD7AepT0Wjw=
+		fDPkNf+xTpZEsMczkxRItb2KE6o=
 		</data>
 		<key>Modules/BlockID.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		m2qUW5Tk/AhR+xyd+bOJqCyMX10=
+		GwPeb2C2Bqu9MZqaB+KG1G0Iuxs=
 		</data>
 		<key>Modules/BlockID.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		jLQhw1ciHJEE2OG8hD7AepT0Wjw=
+		fDPkNf+xTpZEsMczkxRItb2KE6o=
+		</data>
+		<key>Modules/BlockID.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
+		<data>
+		oK89FtijHD84P56r3ecOFxkIUDI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		TEHjXB8upr8yXbhlFAdjDiE1ADo=
+		V28ac6b4X99qg/X3PDS2h/9zD1s=
 		</data>
 		<key>PasskeyInternalVC.nib</key>
 		<data>
@@ -74,11 +82,11 @@
 		</data>
 		<key>SelfieScannerViewController.nib</key>
 		<data>
-		un8PNE4OOQ3zXXlxZniQy0p7qMc=
+		CmQLwNUaOE0bAH0nB+ND8lXo9Rc=
 		</data>
 		<key>default.metallib</key>
 		<data>
-		opt7YtqN9DytztM/+wfjiJwLc3A=
+		+W2ZpJDa8ZqE3XEJuh1ycF1FY+U=
 		</data>
 		<key>deviceModels.json</key>
 		<data>
@@ -115,21 +123,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ULLVKSGXwyOrhfTpBIjwKmubOWQLzCu39UImUQF+ffg=
+			ysUoaua7UKky5WinvGHq3QN88ocpQafI2DWDsgWa5mM=
 			</data>
 		</dict>
 		<key>DocumentScannerViewController.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DarpvfBP5Lovq8xkBioX47mL9t3VkmBadsSge4KcPcI=
+			1Kh6zSitArkAEYrTVHA1DtohzIZWQ+/lXp+tr0B5G/Y=
 			</data>
 		</dict>
 		<key>Headers/BlockID-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1dka+s0lZXUIbxX+9FY6QZZlyOEobAnGsHYnEj6VxBM=
+			SovCosNaOzxBAlzWT4YlNZf/Bcr9XetbIKDkW3eBFB8=
 			</data>
 		</dict>
 		<key>Headers/BlockID.h</key>
@@ -157,63 +165,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			InqVUuukg81i7Xr+OxBll4o+duzVli/rw1e7WeWqxe8=
+			t4r4+tyGsVwVk59ba46V8eOD9lwEhNcDn5+43iTVwT8=
 			</data>
 		</dict>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NU7eqwbWdLU+8pkStgFkhlwOXlTafYL0ucZuZIGgDH0=
+			dBU+pqVznn0dOyHBV4Cz+iJGFRlplSAb7+hc1IaCarc=
 			</data>
 		</dict>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QHbXKxlL2mawUrWJLqIie6E02t48hN2bsGxScgffc3k=
+			zlKLszm2TbjMiRAlMjQOQRS5yJYLefZKUogHI/9pwI0=
 			</data>
 		</dict>
 		<key>Modules/BlockID.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NU7eqwbWdLU+8pkStgFkhlwOXlTafYL0ucZuZIGgDH0=
+			dBU+pqVznn0dOyHBV4Cz+iJGFRlplSAb7+hc1IaCarc=
+			</data>
+		</dict>
+		<key>Modules/BlockID.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8OYqvAnKoplSiMuYiML8uUUjeKGERlVMAMXJ3NKdMy4=
 			</data>
 		</dict>
 		<key>Modules/BlockID.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			InqVUuukg81i7Xr+OxBll4o+duzVli/rw1e7WeWqxe8=
+			t4r4+tyGsVwVk59ba46V8eOD9lwEhNcDn5+43iTVwT8=
 			</data>
 		</dict>
 		<key>Modules/BlockID.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0npEuVK5vURcgW+FpVc4IPZXhxt/I9NVzcHder8BQ10=
+			J0sM0/x1VRSDa/gAXbGYWAZEP/IO8hk8ihqmkuRk4bk=
 			</data>
 		</dict>
 		<key>Modules/BlockID.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ljvNzC1nQMLFXHZUpVxbUQOeS+WbMX+AfqJaCMNDPoY=
+			fQNbcgCJimdSfh6x9B7Xe+qNfvfcgD+VpSCZCyqz87I=
 			</data>
 		</dict>
 		<key>Modules/BlockID.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0npEuVK5vURcgW+FpVc4IPZXhxt/I9NVzcHder8BQ10=
+			J0sM0/x1VRSDa/gAXbGYWAZEP/IO8hk8ihqmkuRk4bk=
+			</data>
+		</dict>
+		<key>Modules/BlockID.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+Fk2BGqlGjvVlN5qMYL2poeBpkbEs3FbHYPZ1KhTBWk=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IyAujFd3rz4tqoPRLhni714Fmq5V424ex0NbcrW2DEw=
+			D2DZgg1u7vGxDFqqgdTHHxfscQ81f+VX3s0pL0IhW/M=
 			</data>
 		</dict>
 		<key>PasskeyInternalVC.nib</key>
@@ -227,14 +249,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZPz2uz7gQoHGM2r9AmsY6McRsym191Wah9bjh2gV92E=
+			iMZQqJAAOhZ0JijWuMw1AkPCBrI/qlj5+2Gzk4EB0wA=
 			</data>
 		</dict>
 		<key>default.metallib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pqtXJFKaukf5niH3/5MmY61j989EdQg7xHFm6gAozxM=
+			eYZ/soh5LOH5HeuRqcXjZcW1rXp26IvnZxZyiLIlvgI=
 			</data>
 		</dict>
 		<key>deviceModels.json</key>
