@@ -740,6 +740,7 @@ public enum OTPSeedUpdateAction {
   public func updateAccessibilityOfKeychain()
   public func commitApplicationWallet()
   public func setPin(pin: Swift.String, proofedBy: Swift.String, completion: @escaping BlockID.UserAPICallback)
+  public func updatePin(newPin: Swift.String, proofedBy: Swift.String, completion: @escaping BlockID.UserAPICallback)
   public func verifyPin(pin: Swift.String) -> Swift.Bool
   public func removePin(pin: Swift.String, completion: @escaping BlockID.UserAPICallback)
   #if compiler(>=5.3) && $NonescapableTypes
@@ -1044,6 +1045,7 @@ public enum AuthAssetType : Swift.String {
   public func enrollPin(pin: Swift.String, proofedBy: Swift.String, tenant: BlockID.BIDTenant, keyPair: BlockID.APIKeyPair, did: Swift.String, ial: Swift.String, completion: @escaping BlockID.UserAPICallback)
   public func verifyPin(pin: Swift.String) -> Swift.Bool
   public func unEnrollPin(pin: Swift.String, tenant: BlockID.BIDTenant, keyPair: BlockID.APIKeyPair, did: Swift.String, ial: Swift.String, completion: @escaping BlockID.UserAPICallback)
+  public func updatePin(newPin: Swift.String, proofedBy: Swift.String, tenant: BlockID.BIDTenant, keyPair: BlockID.APIKeyPair, did: Swift.String, ial: Swift.String, completion: @escaping BlockID.UserAPICallback)
   #if compiler(>=5.3) && $NonescapableTypes
   public func enrollDeviceAuth(allowReEnrollment: Swift.Bool = false, completion: @escaping (Swift.Bool, Any?, Swift.String?) -> Swift.Void)
   #endif
