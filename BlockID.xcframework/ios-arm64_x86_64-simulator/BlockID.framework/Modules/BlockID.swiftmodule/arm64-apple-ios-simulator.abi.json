@@ -17543,28 +17543,6 @@
           },
           {
             "kind": "Function",
-            "name": "isStrongBiometricAvailable",
-            "printedName": "isStrongBiometricAvailable()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:7BlockID0A5IDSDKC26isStrongBiometricAvailableSbyF",
-            "mangledName": "$s7BlockID0A5IDSDKC26isStrongBiometricAvailableSbyF",
-            "moduleName": "BlockID",
-            "declAttributes": [
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "isBiometricEnrollmentUpdated",
             "printedName": "isBiometricEnrollmentUpdated()",
             "children": [
@@ -25544,79 +25522,6 @@
           {
             "kind": "Function",
             "name": "verifyDeviceAuth",
-            "printedName": "verifyDeviceAuth(completion:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(Swift.Bool, BlockID.BiometricError?, Swift.String?) -> ()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Tuple",
-                    "printedName": "(Swift.Bool, BlockID.BiometricError?, Swift.String?)",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Bool",
-                        "printedName": "Swift.Bool",
-                        "usr": "s:Sb"
-                      },
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Optional",
-                        "printedName": "BlockID.BiometricError?",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "BiometricError",
-                            "printedName": "BlockID.BiometricError",
-                            "usr": "s:7BlockID14BiometricErrorO"
-                          }
-                        ],
-                        "usr": "s:Sq"
-                      },
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Optional",
-                        "printedName": "Swift.String?",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "String",
-                            "printedName": "Swift.String",
-                            "usr": "s:SS"
-                          }
-                        ],
-                        "usr": "s:Sq"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:7BlockID15BIDAuthProviderC16verifyDeviceAuth10completionyySb_AA14BiometricErrorOSgSSSgtc_tF",
-            "mangledName": "$s7BlockID15BIDAuthProviderC16verifyDeviceAuth10completionyySb_AA14BiometricErrorOSgSSSgtc_tF",
-            "moduleName": "BlockID",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "verifyDeviceAuth",
             "printedName": "verifyDeviceAuth(requireStrongBiometric:completion:)",
             "children": [
               {
@@ -25628,6 +25533,7 @@
                 "kind": "TypeNominal",
                 "name": "Bool",
                 "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
                 "usr": "s:Sb"
               },
               {
@@ -73221,16 +73127,16 @@
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDLogin\/internal\/BIDDeviceAuthenticator.swift",
       "kind": "BooleanLiteral",
-      "offset": 2902,
+      "offset": 2904,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDLogin\/internal\/BIDDeviceAuthenticator.swift",
       "kind": "BooleanLiteral",
-      "offset": 2972,
-      "length": 4,
-      "value": "true"
+      "offset": 2977,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDAPIs\/Verifiable Credentials\/VerifiableCredentialsAPIs.swift",
@@ -73319,70 +73225,70 @@
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BlockIDSDK.swift",
       "kind": "StringLiteral",
-      "offset": 118376,
+      "offset": 117931,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BlockIDSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 121596,
+      "offset": 121151,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BlockIDSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 124493,
+      "offset": 124048,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BlockIDSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 132095,
+      "offset": 131650,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BlockIDSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 135026,
+      "offset": 134581,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BlockIDSDK.swift",
       "kind": "FloatLiteral",
-      "offset": 139468,
+      "offset": 139023,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BlockIDSDK.swift",
       "kind": "FloatLiteral",
-      "offset": 139546,
+      "offset": 139101,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BlockIDSDK.swift",
       "kind": "StringLiteral",
-      "offset": 139806,
+      "offset": 139361,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BlockIDSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 140216,
+      "offset": 139771,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BlockIDSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 152430,
+      "offset": 151985,
       "length": 1,
       "value": "0"
     },
@@ -73523,6 +73429,13 @@
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDLogin\/BIDAuthProvider.swift",
       "kind": "BooleanLiteral",
       "offset": 10981,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDLogin\/BIDAuthProvider.swift",
+      "kind": "BooleanLiteral",
+      "offset": 12571,
       "length": 5,
       "value": "false"
     },
@@ -74124,56 +74037,56 @@
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDAPIs\/User APIs\/UserAPI.swift",
       "kind": "StringLiteral",
-      "offset": 96807,
+      "offset": 96723,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDAPIs\/User APIs\/UserAPI.swift",
       "kind": "StringLiteral",
-      "offset": 96848,
+      "offset": 96764,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDAPIs\/User APIs\/UserAPI.swift",
       "kind": "StringLiteral",
-      "offset": 98974,
+      "offset": 98890,
       "length": 19,
       "value": "\"mobile_session_id\""
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDAPIs\/User APIs\/UserAPI.swift",
       "kind": "StringLiteral",
-      "offset": 99026,
+      "offset": 98942,
       "length": 20,
       "value": "\"mobile_document_id\""
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDAPIs\/User APIs\/UserAPI.swift",
       "kind": "StringLiteral",
-      "offset": 101032,
+      "offset": 100948,
       "length": 12,
       "value": "\"event_info\""
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDAPIs\/User APIs\/UserAPI.swift",
       "kind": "StringLiteral",
-      "offset": 108597,
+      "offset": 108513,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDAPIs\/User APIs\/UserAPI.swift",
       "kind": "StringLiteral",
-      "offset": 108677,
+      "offset": 108593,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/GauravRane\/Documents\/iosProjects\/ios-kernel-sdk\/BlockIDSDK\/BIDAPIs\/User APIs\/UserAPI.swift",
       "kind": "Array",
-      "offset": 108705,
+      "offset": 108621,
       "length": 2,
       "value": "[]"
     },
